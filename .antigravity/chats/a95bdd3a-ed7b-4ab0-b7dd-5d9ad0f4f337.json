@@ -76,6 +76,18 @@
       "created_at": "2026-11-28T20:58:45.533Z",
       "sender": "macOS",
       "is_cancelled": false
+    },
+    {
+      "id": "3e096aa3-97d5-4a6e-ac07-9dc1ac9aa02a",
+      "role": "user",
+      "content": "显示字体太小，我如何修改",
+      "status": "pending",
+      "model": "gemini-3.8-flash-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": null,
+      "created_at": "2026-11-28T21:01:38.098Z",
+      "sender": "ios",
+      "is_cancelled": false
     }
   ]
 }
