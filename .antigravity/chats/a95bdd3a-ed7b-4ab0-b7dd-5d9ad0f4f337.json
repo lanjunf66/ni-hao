@@ -28,6 +28,42 @@
       "created_at": "2026-11-28T20:53:39.649Z",
       "sender": "macOS",
       "is_cancelled": false
+    },
+    {
+      "id": "cffc7970-720f-4dfe-abeb-cc957ad05402",
+      "role": "user",
+      "content": "好",
+      "status": "pending",
+      "model": "gemini-3.8-flash-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": null,
+      "created_at": "2026-11-28T20:54:07.584Z",
+      "sender": "ios",
+      "is_cancelled": false
+    },
+    {
+      "id": "f159ebcb-10c6-459b-b0a2-a7dec24fb473",
+      "role": "agent",
+      "content": "error: Eligibility check failed: Your current account is not eligible for Antigravity. Verify your account to continue.\n\nAlternatively, try signing in with another personal Google account.\n\nPlease verify your account in your browser to continue:\nhttps://accounts.google.com/v3/signin/continue?plt=AKgnsbsyFjiRrAjmdtcFfAYNDUDKFL2-ijZvh6JXq4oAcY4nPVwKWcyvYYSLv5ixSq6pgAFUYi1_XFPeods_nF2HMnotYE6W0v1R_tvlla5hXjCTxLtg8b0douCJ8fdE27gM6enW4oo5&continue=https://developers.google.com/gemini-code-assist/auth/auth_success_gemini&sarp=1&scc=1&flowName=GlifWebSignIn&authuser\nEligibility check failed: Your current account is not eligible for Antigravity. Verify your account to continue.\n\nAlternatively, try signing in with another personal Google account.\n\nPlease verify your account in your browser to continue:\nhttps://accounts.google.com/v3/signin/continue?plt=AKgnsbsyFjiRrAjmdtcFfAYNDUDKFL2-ijZvh6JXq4oAcY4nPVwKWcyvYYSLv5ixSq6pgAFUYi1_XFPeods_nF2HMnotYE6W0v1R_tvlla5hXjCTxLtg8b0douCJ8fdE27gM6enW4oo5&continue=https://developers.google.com/gemini-code-assist/auth/auth_success_gemini&sarp=1&scc=1&flowName=GlifWebSignIn&authuser",
+      "status": "error",
+      "model": "gemini-3.8-flash-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": "cffc7970-720f-4dfe-abeb-cc957ad05402",
+      "created_at": "2026-11-28T20:54:11.785Z",
+      "sender": "macOS",
+      "is_cancelled": false
+    },
+    {
+      "id": "0a7cad94-6650-4a21-abff-0dd6167e2032",
+      "role": "user",
+      "content": "好",
+      "status": "pending",
+      "model": "gemini-3.8-flash-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": null,
+      "created_at": "2026-11-28T20:58:05.691Z",
+      "sender": "ios",
+      "is_cancelled": false
     }
   ]
 }
