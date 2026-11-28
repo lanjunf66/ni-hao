@@ -3,6 +3,31 @@
   "name": "你好",
   "createdAt": "2026-11-28T20:28:57.048Z",
   "filename": "a95bdd3a-ed7b-4ab0-b7dd-5d9ad0f4f337.json",
-  "geminiStarted": false,
-  "messages": []
+  "geminiStarted": true,
+  "messages": [
+    {
+      "id": "81ca7beb-4940-4c9c-a2d2-f75a09c64c79",
+      "role": "user",
+      "content": "好",
+      "status": "pending",
+      "model": "gemini-3.8-flash-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": null,
+      "created_at": "2026-11-28T20:53:35.102Z",
+      "sender": "ios",
+      "is_cancelled": false
+    },
+    {
+      "id": "eeee5cf8-50b4-481d-a489-e73cbfa39e87",
+      "role": "agent",
+      "content": "error: Eligibility check failed: Your current account is not eligible for Antigravity. Verify your account to continue.\n\nAlternatively, try signing in with another personal Google account.\n\nPlease verify your account in your browser to continue:\nhttps://accounts.google.com/v3/signin/continue?plt=AKgnsbtCH9d79YnKAo33aGn3RbAuS8reCkwGRSUMwHRtptQuB_cbRfBl00ndYoLJ9FXJQwuooKIRWXYOFSOh2-JAJmmWbA_caFyXYrUOqYITLgN_UVC_wCYd4VTO-OT9jPuDxbAi408n&continue=https://developers.google.com/gemini-code-assist/auth/auth_success_gemini&sarp=1&scc=1&flowName=GlifWebSignIn&authuser\nEligibility check failed: Your current account is not eligible for Antigravity. Verify your account to continue.\n\nAlternatively, try signing in with another personal Google account.\n\nPlease verify your account in your browser to continue:\nhttps://accounts.google.com/v3/signin/continue?plt=AKgnsbtCH9d79YnKAo33aGn3RbAuS8reCkwGRSUMwHRtptQuB_cbRfBl00ndYoLJ9FXJQwuooKIRWXYOFSOh2-JAJmmWbA_caFyXYrUOqYITLgN_UVC_wCYd4VTO-OT9jPuDxbAi408n&continue=https://developers.google.com/gemini-code-assist/auth/auth_success_gemini&sarp=1&scc=1&flowName=GlifWebSignIn&authuser",
+      "status": "error",
+      "model": "gemini-3.8-flash-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": "81ca7beb-4940-4c9c-a2d2-f75a09c64c79",
+      "created_at": "2026-11-28T20:53:39.649Z",
+      "sender": "macOS",
+      "is_cancelled": false
+    }
+  ]
 }
